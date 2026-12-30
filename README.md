@@ -16,7 +16,7 @@ A phone-first app for speaking better English. Social skills, character and fina
 
 ## Accounts
 
-Create as many as you like from the sign-in page. Each account sees only its own data. Only emails in `ALLOWED_EMAILS` can use the AI features, and one entry also covers `+tag` addresses such as `you+work@example.com`. A forgotten password is reset from the Supabase dashboard.
+Each account sees only its own data. Supabase's built-in email sender only writes to members of your Supabase organization, so sign up with that address first. For more accounts, use Authentication > Users > Add user in the Supabase dashboard, or connect your own email sender (custom SMTP) to let the sign-in page confirm any address. Only emails in `ALLOWED_EMAILS` can use the AI features, and one entry also covers `+tag` addresses such as `you+work@example.com`. A forgotten password is reset from the Supabase dashboard.
 
 ## Develop
 
